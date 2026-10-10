@@ -1,0 +1,4 @@
+# Secretos y basura del sistema (Mac y Windows)
+.env
+.DS_Store
+Thumbs.db
